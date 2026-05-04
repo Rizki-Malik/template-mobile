@@ -23,7 +23,8 @@
     },
     "web": {
       "output": "static",
-      "favicon": "./assets/images/favicon.png"
+      "favicon": "./assets/images/favicon.png",
+      "bundler": "metro"
     },
     "plugins": [
       "expo-router",
@@ -40,6 +41,10 @@
         }
       ]
     ],
+    "updates": {
+      "fallbackToCacheTimeout": 0,
+      "checkAutomatically": "NEVER"
+    },
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
